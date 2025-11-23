@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GitHub ChatGPT Sidebar — インストールとダウンロード</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>GitHub ChatGPT Sidebar</h1>
+      <p>GitHub 上で ChatGPT ライクなサイドバーを開く Chrome 拡張（OpenAI API 使用）</p>
+    </header>
+
+    <section>
+      <h2>このページについて</h2>
+      <p>ここから拡張をダウンロードして Chrome に読み込めます。拡張は <code>extension/</code> フォルダに入っています。GitHub Actions によって ZIP が自動生成され、<code>/github-chatgpt-sidebar.zip</code> からダウンロードできるようになります。</p>
+    </section>
+
+    <section>
+      <h2>ダウンロード（自動生成 ZIP）</h2>
+      <p>下のボタンから直接ダウンロードできます。ZIP がまだ生成されていない場合は「ZIP を作成」ボタンで Actions を手動実行してください。</p>
+
+      <div class="download-area">
+        <a id="downloadLink" class="btn" href="/github-chatgpt-sidebar.zip" download>拡張をダウンロード (ZIP)</a>
+        <button id="rebuildBtn" class="btn secondary">ZIP を作成（Actions 実行）</button>
+      </div>
+      <p id="downloadStatus" class="muted">ZIP ファイルの存在を確認しています…</p>
+    </section>
+
+    <section>
+      <h2>スクリーンショット / デモ (assets/ に画像を置いてください)</h2>
+      <div class="media-grid">
+        <figure>
+          <img src="assets/screenshot-1.png" alt="スクリーンショット1" onerror="this.style.opacity=0.25; this.nextElementSibling.style.display='block'">
+          <figcaption>サイドバーのスクリーンショット</figcaption>
+          <div class="missing">assets/screenshot-1.png が存在しません。assets フォルダに追加してください。</div>
+        </figure>
+        <figure>
+          <img src="assets/demo.gif" alt="デモ GIF" onerror="this.style.opacity=0.25; this.nextElementSibling.style.display='block'">
+          <figcaption>動作デモ（GIF）</figcaption>
+          <div class="missing">assets/demo.gif が存在しません。assets フォルダに追加してください。</div>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>動画チュートリアル</h2>
+      <p>下はサンプルの埋め込みです。自分の動画を <code>assets/tutorial.mp4</code> に置くか、YouTube の URL に差し替えてください。</p>
+      <div class="video-wrap">
+        <video id="tutorialVideo" controls width="720" preload="none">
+          <source src="assets/tutorial.mp4" type="video/mp4">
+          お使いのブラウザは video タグに対応していません。<a href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener">こちらの YouTube</a> をご覧ください。
+        </video>
+      </div>
+    </section>
+
+    <section>
+      <h2>インストール手順（簡易）</h2>
+      <ol>
+        <li>「拡張をダウンロード (ZIP)」を押して ZIP を取得（または <code>docs/github-chatgpt-sidebar.zip</code> を直接ダウンロード）。</li>
+        <li>ZIP を解凍してフォルダを用意（例: <code>~/Downloads/github-chatgpt-sidebar/</code>）。</li>
+        <li>Chrome を開き <code>chrome://extensions</code> にアクセス → 右上の「デベロッパーモード」をオン。</li>
+        <li>「パッケージ化されていない拡張機能を読み込む」を押し、解凍したフォルダを選択。</li>
+        <li>オプションページで OpenAI API キーを設定（拡張内のオプション参照）。</li>
+      </ol>
+    </section>
+
+    <footer>
+      <p>作成者: imnotyuto</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
